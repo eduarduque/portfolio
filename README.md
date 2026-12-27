@@ -1,28 +1,12 @@
-# Eduardo Duque — Portfolio
+# Eduardo Duque: portfolio
 
-Personal portfolio website built with vanilla HTML, CSS, and JavaScript.
+My personal site: projects, skills, experience and how to reach me.
 
-**Live site:** _coming soon (GitHub Pages)_
+**Live site:** https://eduarduque.github.io/portfolio/
 
-## Features
+Plain HTML, CSS and JavaScript, with no framework or build step. Open `index.html` in a browser to run it.
 
-- Typing animation cycling through roles/titles
-- Scroll fade-in animations on sections
-- Active nav link highlighting on scroll
-- Mobile-responsive with hamburger menu
-- Dark theme with sky-blue accent
-
-## Sections
-
-- **About** — bio, photo, stats (GPA, credits, experience, languages)
-- **Skills** — Programming, AI & APIs, Tools & Platforms, Soft Skills
-- **Projects** — featured project cards with tech stack tags
-- **Experience** — timeline of work history
-- **Contact** — email, phone, location, GitHub, LinkedIn
-
-## Stack
-
-Plain HTML / CSS / JavaScript — no frameworks, no build step. Open `index.html` directly in a browser.
+It works from a phone up to a wide screen, with a keyboard, and without JavaScript, and it respects the reduced-motion setting.
 
 ## Adding a project
 
@@ -32,7 +16,9 @@ Copy a project card block in `index.html` inside `.projects-grid` and fill in th
 <div class="project-card">
     <div class="project-header">
         <span class="project-badge">Your Tag</span>
-        <a href="https://github.com/eduarduque/repo" target="_blank" rel="noopener" class="project-link">GitHub &rarr;</a>
+        <div class="project-links">
+            <a href="https://github.com/eduarduque/repo" class="project-link" aria-label="Project Name: code">Code &rarr;</a>
+        </div>
     </div>
     <h3>Project Name</h3>
     <p>Description of what it does and why it matters.</p>
@@ -45,4 +31,4 @@ Copy a project card block in `index.html` inside `.projects-grid` and fill in th
 
 ## Deployment
 
-Hosted on GitHub Pages — push to `main` and the site updates automatically.
+Hosted on GitHub Pages. Push to `master` and the site updates automatically.

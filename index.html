@@ -3,18 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eduardo Duque — Portfolio</title>
+    <title>Eduardo Duque | Computer Science Student and Developer</title>
+    <meta name="description" content="Eduardo Duque is a bilingual computer science student at Texas State University who builds web apps and AI search tools. See his projects and experience.">
+    <link rel="canonical" href="https://eduarduque.github.io/portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Eduardo Duque | Computer Science Student and Developer">
+    <meta property="og:description" content="Web apps and AI search tools by a bilingual computer science student at Texas State University.">
+    <meta property="og:url" content="https://eduarduque.github.io/portfolio/">
+    <meta property="og:image" content="https://eduarduque.github.io/portfolio/ResumePhoto.jpg">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a href="#main" class="skip-link">Skip to content</a>
 
     <!-- Nav -->
-    <nav id="navbar">
+    <nav id="navbar" aria-label="Main">
         <div class="nav-container">
-            <a href="#home" class="nav-logo">ED</a>
+            <a href="#home" class="nav-logo" aria-label="Eduardo Duque, back to top">ED</a>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -22,27 +31,29 @@
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <button class="nav-toggle" id="navToggle">&#9776;</button>
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">&#9776;</button>
         </div>
     </nav>
+
+    <main id="main">
 
     <!-- Hero -->
     <section id="home" class="hero">
         <div class="hero-content">
             <p class="hero-greeting">Hello, I'm</p>
             <h1 class="hero-name">Eduardo Duque</h1>
-            <p class="hero-subtitle"><span id="typed-text"></span><span class="cursor">|</span></p>
+            <p class="hero-subtitle">CS student at Texas State, open to internships</p>
             <p class="hero-description">
-                CS student at Texas State University building AI tools and web applications.
-                Bilingual (English/Spanish) with 3+ years of experience bridging technology and people.
+                Bilingual computer science student (English and Spanish) who likes listening to people
+                and building what they need.
             </p>
             <div class="hero-cta">
                 <a href="#projects" class="btn btn-primary">View My Work</a>
                 <a href="#contact" class="btn btn-secondary">Get In Touch</a>
             </div>
             <div class="hero-social">
-                <a href="https://github.com/eduarduque" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://www.linkedin.com/in/eduardo-duque-b726021bb" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com/eduarduque">GitHub</a>
+                <a href="https://www.linkedin.com/in/eduardo-duque-b726021bb">LinkedIn</a>
             </div>
         </div>
     </section>
@@ -53,26 +64,12 @@
             <h2 class="section-title">About Me</h2>
             <div class="about-grid">
                 <div class="about-photo">
-                    <img src="ResumePhoto.png" alt="Photo of Eduardo Duque" class="about-image">
+                    <img src="ResumePhoto.jpg" alt="Eduardo Duque" width="640" height="800" class="about-image">
                 </div>
                 <div class="about-text">
-                    <p>I'm a Junior at <strong>Texas State University</strong> pursuing a BS in Computer Science with an Applied Mathematics minor. I'm a practical builder — I learn by making things that solve real problems.</p>
-                    <p>My flagship project is an <strong>AI-powered academic advisor</strong> built with the Claude API and a custom prerequisite graph engine — born from my own frustration with navigating a complex CS degree as a transfer student.</p>
-                    <p>I'm bilingual (English/Spanish) and have spent 3+ years working in people-facing, high-stakes roles in higher education — which means I build for real users, not just for demos.</p>
-                    <div class="about-stats">
-                        <div class="stat">
-                            <span class="stat-number">64</span>
-                            <span class="stat-label">Credits</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">3+</span>
-                            <span class="stat-label">Yrs Experience</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">2</span>
-                            <span class="stat-label">Languages</span>
-                        </div>
-                    </div>
+                    <p>I'm a junior at <strong>Texas State University</strong>, studying computer science with a minor in applied mathematics. I expect to graduate in August 2028.</p>
+                    <p>Before that I earned an associate degree in information technology at <strong>Northeast Community College</strong> with a 3.8 GPA and Phi Theta Kappa honors. In 2023 I won first place in Nebraska in the SkillsUSA robotics competition.</p>
+                    <p>While I was there I worked as a Resident Assistant, then at the Service Center, helping students and staff with their tech problems.</p>
                 </div>
             </div>
         </div>
@@ -84,39 +81,49 @@
             <h2 class="section-title">Skills</h2>
             <div class="skills-grid">
                 <div class="skill-card">
-                    <h3>Programming</h3>
+                    <h3>Languages</h3>
                     <div class="skill-tags">
                         <span class="tag">Python</span>
                         <span class="tag">C++</span>
                         <span class="tag">JavaScript</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">Java</span>
+                        <span class="tag">C#</span>
                         <span class="tag">HTML / CSS</span>
                     </div>
                 </div>
                 <div class="skill-card">
-                    <h3>AI &amp; APIs</h3>
+                    <h3>Web &amp; data</h3>
                     <div class="skill-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Next.js</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Tailwind CSS</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">SQLite</span>
+                        <span class="tag">Supabase</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>AI</h3>
+                    <div class="skill-tags">
+                        <span class="tag">RAG</span>
+                        <span class="tag">Embeddings</span>
                         <span class="tag">Claude API</span>
-                        <span class="tag">Anthropic SDK</span>
-                        <span class="tag">NetworkX</span>
-                        <span class="tag">Prompt Engineering</span>
+                        <span class="tag">MCP</span>
+                        <span class="tag">Ollama</span>
                     </div>
                 </div>
                 <div class="skill-card">
-                    <h3>Tools &amp; Platforms</h3>
+                    <h3>Tools &amp; IT</h3>
                     <div class="skill-tags">
-                        <span class="tag">Git &amp; GitHub</span>
-                        <span class="tag">Azure</span>
-                        <span class="tag">Microsoft 365</span>
-                        <span class="tag">VS Code</span>
-                    </div>
-                </div>
-                <div class="skill-card">
-                    <h3>Soft Skills</h3>
-                    <div class="skill-tags">
-                        <span class="tag">Bilingual (EN/ES)</span>
-                        <span class="tag">Technical Communication</span>
-                        <span class="tag">Conflict Resolution</span>
-                        <span class="tag">Project Management</span>
+                        <span class="tag">Git</span>
+                        <span class="tag">GitHub Actions</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Linux</span>
+                        <span class="tag">Azure accounts</span>
+                        <span class="tag">Cisco Packet Tracer</span>
                     </div>
                 </div>
             </div>
@@ -129,69 +136,91 @@
             <h2 class="section-title">Projects</h2>
             <div class="projects-grid">
 
-                <div class="project-card featured">
+                <div class="project-card">
                     <div class="project-header">
-                        <span class="project-badge">Featured</span>
-                        <a href="https://github.com/eduarduque" target="_blank" rel="noopener" class="project-link">GitHub &rarr;</a>
+                        <span class="project-badge">AI search</span>
+                        <div class="project-links">
+                            <a href="https://github.com/eduarduque/ai-research-system" class="project-link" aria-label="AI Research System: code">Code &rarr;</a>
+                        </div>
                     </div>
-                    <h3>TXState AI Academic Advisor</h3>
-                    <p>
-                        A CLI chatbot that acts as a personal academic advisor for my CS degree at Texas State University.
-                        It tracks completed and in-progress courses, maps prerequisite chains across the full degree plan
-                        using a graph engine, computes graduation gaps, and feeds all that structured context to Claude AI
-                        for conversational advising — something a generic chatbot can't do.
-                    </p>
+                    <h3>AI Research System</h3>
+                    <p>Searches a personal library of articles by keyword and by meaning, then answers questions with sources. On 52 questions kept out of tuning, the right article ranks first 92.3% of the time.</p>
                     <div class="project-tech">
-                        <span class="tag tag-accent">Python</span>
-                        <span class="tag tag-accent">Claude API</span>
-                        <span class="tag tag-accent">NetworkX</span>
-                        <span class="tag tag-accent">JSON</span>
+                        <span class="tag tag-accent">TypeScript</span>
+                        <span class="tag tag-accent">Next.js</span>
+                        <span class="tag tag-accent">SQLite</span>
+                        <span class="tag tag-accent">RAG</span>
+                        <span class="tag tag-accent">Ollama</span>
+                        <span class="tag tag-accent">MCP</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-badge">Web app</span>
+                        <div class="project-links">
+                            <a href="https://ridesm2.vercel.app" class="project-link" aria-label="RideSM: live app">Live app &rarr;</a>
+                            <a href="https://github.com/eduarduque/ridesm2" class="project-link" aria-label="RideSM: code">Code &rarr;</a>
+                        </div>
+                    </div>
+                    <h3>RideSM</h3>
+                    <p>A carpool board for San Marcos students. Drivers post rides, riders request seats, and both sides chat in real time. Database rules decide who can see and change what.</p>
+                    <div class="project-tech">
+                        <span class="tag tag-accent">Next.js</span>
+                        <span class="tag tag-accent">TypeScript</span>
+                        <span class="tag tag-accent">Supabase</span>
+                        <span class="tag tag-accent">PostgreSQL</span>
                     </div>
                 </div>
 
                 <div class="project-card">
                     <div class="project-header">
                         <span class="project-badge">Security</span>
-                        <a href="https://github.com/eduarduque" target="_blank" rel="noopener" class="project-link">GitHub &rarr;</a>
+                        <div class="project-links">
+                            <a href="https://github.com/eduarduque/cybersecurity-readiness-tool" class="project-link" aria-label="Cybersecurity Readiness Tool: code">Code &rarr;</a>
+                        </div>
                     </div>
-                    <h3>Sentinel — AI Connector Security Monitor</h3>
-                    <p>
-                        Scans the domains and services connected to a Claude AI setup and flags security risks in real time.
-                        Checks SSL cert expiry, missing HTTP security headers, known CVEs via the OSV vulnerability database,
-                        and GitHub supply chain signals (archived repos, suspicious commits, ownership changes).
-                        Outputs a 0–100 risk score with SAFE / LOW / MEDIUM / HIGH / CRITICAL bands.
-                    </p>
+                    <h3>Cybersecurity Readiness Tool</h3>
+                    <p>A five-question check that scores a small business from 0 to 100 on security basics, with a dashboard for reviewing results and weekly tips by email.</p>
                     <div class="project-tech">
-                        <span class="tag tag-accent">Python</span>
-                        <span class="tag tag-accent">OSV API</span>
-                        <span class="tag tag-accent">GitHub API</span>
-                        <span class="tag tag-accent">TLS / SSL</span>
-                        <span class="tag tag-accent">CLI</span>
+                        <span class="tag tag-accent">Next.js</span>
+                        <span class="tag tag-accent">TypeScript</span>
+                        <span class="tag tag-accent">Supabase</span>
+                        <span class="tag tag-accent">Resend</span>
                     </div>
                 </div>
 
                 <div class="project-card">
                     <div class="project-header">
-                        <span class="project-badge">Web App</span>
-                        <a href="https://eduarduque.github.io/Typing-test/" target="_blank" rel="noopener" class="project-link">Live Demo &rarr;</a>
+                        <span class="project-badge">AI</span>
+                        <div class="project-links">
+                            <a href="https://github.com/eduarduque/txstate-advisor" class="project-link" aria-label="TXState AI Academic Advisor: code">Code &rarr;</a>
+                        </div>
+                    </div>
+                    <h3>TXState AI Academic Advisor</h3>
+                    <p>A command-line advisor for my own degree. It maps every prerequisite as a graph, works out what I can take and what's missing, and gives that to Claude to answer questions.</p>
+                    <div class="project-tech">
+                        <span class="tag tag-accent">Python</span>
+                        <span class="tag tag-accent">Claude API</span>
+                        <span class="tag tag-accent">NetworkX</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-badge">Web app</span>
+                        <div class="project-links">
+                            <a href="https://eduarduque.github.io/Typing-test/" class="project-link" aria-label="Typing Practice: live app">Live app &rarr;</a>
+                            <a href="https://github.com/eduarduque/Typing-test" class="project-link" aria-label="Typing Practice: code">Code &rarr;</a>
+                        </div>
                     </div>
                     <h3>Typing Practice</h3>
-                    <p>
-                        A browser-based typing practice tool with multiple content modes — Words, Letters,
-                        and Numbers — and seven color themes. Built to sharpen keyboard accuracy and speed
-                        through focused exercises with instant visual feedback.
-                    </p>
+                    <p>Typing drills for words, letters and numbers in the browser, with seven color themes.</p>
                     <div class="project-tech">
                         <span class="tag tag-accent">HTML</span>
                         <span class="tag tag-accent">CSS</span>
                         <span class="tag tag-accent">JavaScript</span>
                     </div>
-                </div>
-
-                <div class="project-card coming-soon">
-                    <h3>More Projects Coming Soon</h3>
-                    <p>Currently building — check back soon or follow on GitHub to stay updated.</p>
-                    <a href="https://github.com/eduarduque" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Follow on GitHub</a>
                 </div>
 
             </div>
@@ -208,14 +237,13 @@
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Web Development &amp; Administrative Intern</h3>
-                            <span class="timeline-org">XPM</span>
+                            <h3>Web Developer Intern</h3>
+                            <span class="timeline-org">XP Marketing (XPM)</span>
                         </div>
-                        <span class="timeline-date">Summer 2024 – Summer 2025</span>
+                        <span class="timeline-date">May 2025 – Aug 2025</span>
                         <ul>
-                            <li>Balanced technical project work with client-facing communications and project management</li>
-                            <li>Managed digital scheduling and client intake for a remote-first professional team</li>
-                            <li>Optimized office workflow through digital record management and professional client correspondence</li>
+                            <li>Interviewed residents and turned what they said into a city app prototype</li>
+                            <li>Built responsive React interfaces connected to REST APIs in Node.js and Python</li>
                         </ul>
                     </div>
                 </div>
@@ -224,14 +252,13 @@
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Lead Student Assistant / Service Center Rep</h3>
+                            <h3>Service Center Representative</h3>
                             <span class="timeline-org">Northeast Community College</span>
                         </div>
                         <span class="timeline-date">Aug 2023 – Dec 2024</span>
                         <ul>
-                            <li>Primary face of the Service Center — managed high-volume inquiries from students, parents, and faculty</li>
-                            <li>Coordinated front-desk operations including intake paperwork and departmental routing</li>
-                            <li>Lead Spanish translator, ensuring non-English speaking families had full access to campus services</li>
+                            <li>Helped students and staff with Wi-Fi, Azure account and malware problems</li>
+                            <li>Worked on hardware and network cabling</li>
                         </ul>
                     </div>
                 </div>
@@ -240,14 +267,13 @@
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>Resident Assistant &amp; Office Liaison</h3>
+                            <h3>Resident Assistant</h3>
                             <span class="timeline-org">Northeast Community College</span>
                         </div>
                         <span class="timeline-date">Aug 2022 – May 2023</span>
                         <ul>
-                            <li>Managed administrative duties for a residential hall of 100+ students including emergency response</li>
-                            <li>Assisted Housing Office with large-scale event planning and new student orientations</li>
-                            <li>Maintained 100% accuracy in sensitive student records and incident reporting</li>
+                            <li>Visited every resident each month to see how they were doing</li>
+                            <li>Helped shy students make friends, and helped one resident find a job</li>
                         </ul>
                     </div>
                 </div>
@@ -262,8 +288,7 @@
             <h2 class="section-title">Get In Touch</h2>
             <div class="contact-wrapper">
                 <p class="contact-intro">
-                    I'm open to internships, project collaborations, and opportunities in software development and AI.
-                    Feel free to reach out — I respond fast.
+                    I'm looking for internships in software development and IT. Email is the best way to reach me.
                 </p>
                 <div class="contact-items">
                     <div class="contact-item">
@@ -280,21 +305,23 @@
                     </div>
                     <div class="contact-item">
                         <span class="contact-label">GitHub</span>
-                        <a href="https://github.com/eduarduque" target="_blank" rel="noopener">github.com/eduarduque</a>
+                        <a href="https://github.com/eduarduque">github.com/eduarduque</a>
                     </div>
                     <div class="contact-item">
                         <span class="contact-label">LinkedIn</span>
-                        <a href="https://www.linkedin.com/in/eduardo-duque-b726021bb" target="_blank" rel="noopener">Eduardo Duque</a>
+                        <a href="https://www.linkedin.com/in/eduardo-duque-b726021bb">Eduardo Duque</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    </main>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>Eduardo Duque &middot; San Marcos, TX &middot; <a href="https://github.com/eduarduque" target="_blank" rel="noopener">GitHub</a></p>
+            <p>Eduardo Duque &middot; San Marcos, TX &middot; <a href="https://github.com/eduarduque">GitHub</a></p>
         </div>
     </footer>
 
